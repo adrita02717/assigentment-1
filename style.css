@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+    background-repeat: no-repeat;
+}
+
+/* navbar start  */
+header{
+    display: flex;
+    justify-content: space-between;
+}
+nav-manu{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+/* navbar end  */
